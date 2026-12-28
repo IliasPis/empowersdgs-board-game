@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/BoardTurn/BoardTurn.csproj" />
+  <Project Path="tests/BoardTurn.Tests/BoardTurn.Tests.csproj" />
+  <Project Path="demo/BoardTurn.Demo.csproj" />
+</Solution>
